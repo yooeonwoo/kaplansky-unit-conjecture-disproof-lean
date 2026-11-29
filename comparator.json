@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Kaplansky.promislow_group_is_torsionfree",
+    "Kaplansky.UnitConjecture.counterexamples.i",
+    "Kaplansky.UnitConjecture.counterexamples.ii",
+    "Kaplansky.counter_unit_conjecture",
+    "Kaplansky.counter_unit_conjecture_weak"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
